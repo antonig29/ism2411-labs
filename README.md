@@ -23,3 +23,7 @@ Each script is standalone. Open a terminal and run:
 ```
 python3 week07/functions.py
 ```
+
+
+
+## Reflection
